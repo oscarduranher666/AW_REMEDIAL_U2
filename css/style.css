@@ -1,0 +1,93 @@
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f8f9fa;
+    color: #222;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    opacity: 0.8;
+}
+
+.navbar {
+    background: #ffffff !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: #24527a !important;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #333;
+}
+
+.nav-link:hover {
+    color: #24527a;
+}
+
+.nav-link.active {
+    color: #24527a !important;
+}
+
+.hero {
+    background: linear-gradient(180deg, rgba(36,82,122,0.06), rgba(36,82,122,0.02));
+    padding: 3rem 0;
+}
+
+.card-3d {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.card-3d img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.promo-banner {
+    background: linear-gradient(90deg, rgba(36,82,122,0.08), rgba(36,82,122,0.02));
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.sidebar .card,
+.sidebar .promo-banner {
+    margin-bottom: 1.5rem;
+}
+
+.small-muted {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+footer {
+    background: #ffffff;
+    border-top: 1px solid #e9ecef;
+}
+
+@media (max-width: 767.98px) {
+
+    .sidebar,
+    .promo-banner,
+    .footer-extra,
+    .social-float {
+        display: none !important;
+    }
+
+    /* Hero centrado en móvil */
+    .hero {
+        text-align: center;
+    }
+}
